@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+
+ <head>
+  
+   <title>My First Website</title>
+  
+   <style>
+   
+      body{
+        background-color:#f1f5f9;
+        color:#222;
+        font-family:Arial,sans-serif;
+        margin:0;
+        padding:0;
+      }
+      
+      h1{
+        color:darkblue;
+      }
+      
+      h2{
+        color:#1e40af;
+      }
+      
+      section{
+        backgroung-color:white;
+        color:20px;
+        margin:20px;
+        padding:12px;
+      }
+  
+      input,textarea{
+        width:90%;
+        padding:12px;
+        margin-top:8px;
+        border:1px solid gray;
+        border-radius:8px;
+      }
+      
+      textarea{
+        height=100px;
+      }
+      
+      form button{
+        background-color:#2563eb;
+        color:white;
+        padding:12px 20px;
+        border-radius:8px;
+        cursor:pointer;
+      }
+   
+      #about{
+        background-color:white;
+        padding:25px;
+        margin:20px;
+        border-radius:15px;
+        box-shadow:0 2px 8px gray; 
+      }
+      
+      #about h2{
+        color:darkblue;
+      }
+      
+      #about p{
+        line-height:1.7;
+      }
+   
+      .skills{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px
+      }
+      
+      .card{
+        background-color:white;
+        padding:20px;
+        border-radius:12px;
+        width:120px;
+        box-shadow:0 2px 8px gray;
+      }
+      
+      .card h3{
+        color:darkblue;
+      }
+      
+      .card p {
+        font-size:14px;
+      }
+   
+      nav{
+        background-color:#1e3a8a;
+        padding:18px;
+        text-align:center;
+      }
+      
+      nav a{
+        color:white;
+        text-decoration:none;
+        margin:10px;
+        font-weight:bold;
+        
+      }
+   
+     body{
+       background-color:lightyellow;
+       font-family:Arial;
+       text-align:Center;
+     }
+     
+     h1{
+       color:brown;
+     }
+     
+     p{
+       font-size:22px;
+     }
+     
+     button{
+       color:black;
+     }
+     
+     footer{
+       background-color:#1e3a8a;
+       color:white;
+       text-align:center;
+       padding:20px;
+       margin-top:20px;
+     }
+     
+     .social-links{
+       text-align:center;
+       padding:20px;
+       background-color:white;
+       margin:20px;
+       border-radius:12px;
+     }
+     
+     .social-links a{
+       display:inline-block;
+       background-color:darkblue;
+       color:white;
+       padding:10px 15px;
+       margin:5px;
+       border-radius:8px;
+       text-decoration:none;
+     }
+   </style>
+   
+ </head>
+ 
+ <body>
+ 
+    <nav>
+      <a href="#home">home</a>
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
+    </nav>
+     
+   <h1 id="home">Welcome to My Website</h1>
+  
+   <section id="about">
+      <h2>about me</h2>
+      
+      <p>
+        hello! I am a BCA student
+        I am learning html,css and javascript
+        my dream is to become a software developer.
+      </p>
+      
+      <p>
+        I love learning new technology
+        and creating websites
+      </p>
+      
+   </section>
+   
+   <h2>My goal</h2>
+   
+   <p>I want to become a software developer </p>
+   
+   <h2 id="skills">My skills</h2>
+   
+   <div class="skills">
+   
+      <div class="card">
+         <h3>html</h3>
+         <p>website structure</p>
+      </div>
+      
+      <div class="card">
+          <h3>css</h3>
+          <p>website design</p>
+      </div>
+      
+      <div class="card">
+           <h3>javascript</h3>
+           <p>website functionality</p>
+      </div>
+      
+      <div class="card">
+           <h3>python</h3>
+           <p>programming</p>
+      </div>
+     
+   </div>
+ 
+    <h2>My Photo</h2>
+
+    <img src="https://placehold.co/2000x2000"
+    alt="My Photo"
+    width="150">
+
+   
+   <h2 id="contact">Contact me</h2>
+   
+   <a href="https://wa.me/919574474920"target="_blank">
+   
+   <button>Contact me on Whatsapp</button>
+   
+   </a>
+   
+   <form onsubmit="sendMessage(event)">
+   
+   <label>Your Name</label>
+   <input type="text" id="name"
+   placeholder="Enter Your Name" required>
+   
+   <br><br>
+   
+   <label>Your Email</label>
+   <input type="email" id="email"
+   placeholder="Enter Your Email" required>
+   
+   <br><br>
+   
+   <label>Your Message</label>
+   <textarea id="msg"
+   placeholder="Write Your Message" required>
+   </textarea>
+   
+   <button type="submit">Send Message</button>
+   
+   </form>
+   
+   <p id="result"></p>
+   
+   <h2>My Javascript</h2>
+  
+   <button onclick="showMessage()">
+     Click me
+   </button>
+   
+   <p id="message"></p>
+   
+   <script>
+     function showMessage(){
+       document.getElementById("message").innerHTML=
+       "Hello! Welcome to My Website❤️";
+       
+     }
+     
+     function sendMessage(event){
+       event.preventDefault();
+       
+       let name = document.getElementById("name").value;
+       
+       document.getElementById("result").innerHTML=
+       "Thank you "+name+"! Your message is ready.";
+     }
+   </script>
+   
+   <div class="social-links">
+        <h2>Connect with me</h2>
+        
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        
+        <a href="https://github.com/urvishparmar09-web/" target="_blank">GitHub</a>
+   
+   </div>
+   
+   <footer>
+   
+           <p>Created by Urvish❤️</p>
+           
+           <P>&copy; My personal website</p>
+           
+   </footer>
+      
+ </body>
+ 
+</html>
